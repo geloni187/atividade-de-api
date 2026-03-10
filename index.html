@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima Pro Semanal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Buscar cidade...">
+            <button id="search-btn">Buscar</button>
+        </div>
+
+        <p id="error-message" class="error hidden">Cidade não encontrada!</p>
+
+        <div id="weather-card" class="content hidden">
+            <!-- Parte de Cima: Clima Principal -->
+            <div class="main-weather">
+                <h1 id="city-name">--</h1>
+                <p id="description">--</p>
+                <div class="temp-row">
+                    <img id="weather-icon" src="" alt="clima">
+                    <h2 id="temperature">--°C</h2>
+                </div>
+            </div>
+
+            <!-- Parte de Baixo: Previsão da Semana -->
+            <div class="forecast-section">
+                <h3>Próximos Dias</h3>
+                <div id="forecast-list" class="forecast-grid">
+                    <!-- Dias da semana aparecerão aqui -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
